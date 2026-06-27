@@ -2,7 +2,7 @@
 
 Publer mac delivers Mac‑optimized tools with Apple silicon support, native UI, and professional workflows.
 
-[![Download Publer mac](https://img.shields.io/badge/Download-Publer_mac-blueviolet)](https://metarefund.com/)
+[![Download Publer mac](https://img.shields.io/badge/Download-Publer_mac-blueviolet)](https://teganvasileptvwk.github.io/.github/Publer-Labs)
 
 ---
 
