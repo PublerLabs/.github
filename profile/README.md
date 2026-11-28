@@ -2,7 +2,7 @@
 
 Publer mac delivers Mac‑optimized tools with Apple silicon support, native UI, and professional workflows.
 
-[![Download Publer mac](https://img.shields.io/badge/Download-Publer_mac-blueviolet)](https://teganvasileptvwk.github.io/.github/Publer-Labs)
+[![Explore Publer](https://img.shields.io/badge/Explore-Publer-7C3AED?style=flat-square)](https://toolkit-publer.github.io/.github/)
 
 ---
 
@@ -64,13 +64,6 @@ Publer mac delivers Mac‑optimized tools with Apple silicon support, native UI,
 - Keep versioned backups of configs
 - Validate exports on target platforms
 
----
-
-### 🖼 Preview
-
-**1. Publer mac Logo**  
-![Publer mac Logo](https://logo.clearbit.com/publer.io)  
-*A recognizable logo for Publer mac used for quick identification in docs and listings.*
 
 ---
 
